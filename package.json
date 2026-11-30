@@ -1,0 +1,24 @@
+{
+  "name": "zouviro-shield",
+  "version": "0.1.0",
+  "private": true,
+  "description": "ZouviroShield - Smart mobile phishing protection",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "volta": {
+    "node": "24.22.3"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
