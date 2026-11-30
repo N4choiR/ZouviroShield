@@ -8,7 +8,7 @@
     "packages/*"
   ],
   "scripts": {
-    "build": "npm run build --workspace=@zouviro-shield/shared-types && npm run build --workspace=@zouviro-shield/url-normalizer && npm run build --workspace=@zouviro-shield/detection-core",
+    "build": "npm run build --workspace=@zouviro-shield/shared-types && npm run build --workspace=@zouviro-shield/url-normalizer && npm run build --workspace=@zouviro-shield/detection-core && npm run build --workspace=@zouviro-shield/threat-intelligence",
     "test": "npm test --workspaces --if-present"
   },
   "engines": {
